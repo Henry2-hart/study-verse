@@ -1,0 +1,37 @@
+plugins {
+    id "com.android.library"
+    id "org.jetbrains.kotlin.android"
+}
+
+group = "net.wolverinebeach.flutter_timezone"
+version = "1.0-SNAPSHOT"
+
+android {
+    namespace "net.wolverinebeach.flutter_timezone"
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 16
+    }
+
+    sourceSets {
+        main.java.srcDirs += "src/main/kotlin"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_17.toString()
+    }
+
+    lint {
+        disable += "InvalidPackage"
+    }
+}
+
+dependencies {
+    implementation "org.jetbrains.kotlin:kotlin-stdlib"
+}

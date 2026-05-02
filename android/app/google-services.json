@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "541053777742",
+    "project_id": "studyverse-31256",
+    "storage_bucket": "studyverse-31256.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541053777742:android:eb7c5ea810685c0316d01f",
+        "android_client_info": {
+          "package_name": "com.Hbxtechnologies.studyverse"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "541053777742-2v5rcs16o5cnvh8gba44e2t59h7oidp4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.Hbxtechnologies.studyverse",
+            "certificate_hash": "de309672db4747106c3d87e9fdb85f297d82e0aa"
+          }
+        },
+        {
+          "client_id": "541053777742-kus3tfica3kaoshhl4b6ript4m5dvn0i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkSGmaF4X3HTxNAUVQY52jGR42ml1f8LI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "541053777742-kus3tfica3kaoshhl4b6ript4m5dvn0i.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "541053777742-9ir5n11tg3upsb2ottlmt2uqpes3l4m9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.Hbxtechnologies.studyverse"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
